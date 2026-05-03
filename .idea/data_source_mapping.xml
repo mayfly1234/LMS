@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="DataSourcePerFileMappings">
+    <file url="file://$PROJECT_DIR$/src/main/java/com/luo/springboot_lms/mapper/BookMapper.java" value="d294e647-714f-46f5-b79a-b6baeb3818fa" />
+    <file url="file://$PROJECT_DIR$/src/main/java/com/luo/springboot_lms/mapper/BorrowRecordMapper.java" value="d294e647-714f-46f5-b79a-b6baeb3818fa" />
+    <file url="file://$PROJECT_DIR$/src/main/java/com/luo/springboot_lms/mapper/CategoryMapper.java" value="d294e647-714f-46f5-b79a-b6baeb3818fa" />
+    <file url="file://$PROJECT_DIR$/src/main/java/com/luo/springboot_lms/mapper/ReaderMapper.java" value="d294e647-714f-46f5-b79a-b6baeb3818fa" />
+  </component>
+</project>
